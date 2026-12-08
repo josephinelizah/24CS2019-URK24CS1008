@@ -1,11 +1,19 @@
-# Experiment 1 - Git Essentials
+# Experiment 1: Git Essentials
 Course Code: 24CS2019
 Experiment Number: 01
-Register Number: URK24CS1008
-Name: Your Name
-Aim: Implement Git version control and GitHub pull request workflows.
-Git Operations: Clone, Add, Commit, Branch, Push, Pull Request, Merge.
-Result: Successfully completed Experiment 1.
-
-## Feature Update
-Added feature update section via branch workflow.
+## Aim
+To perform basic Git operations.
+## Student Details
+Name:
+Register Number:
+## Git Operations
+1. Git Configuration
+2. Repository Cloning
+3. Git Add
+4. Git Commit
+5. Git Push
+6. Branch Creation
+7. Pull Request
+8. Merge
+## Result
+Git operations were successfully performed.
